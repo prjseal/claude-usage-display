@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.log
+*.log.*
+config.json
+firmware/*.uf2
+tools/
+
+build/
